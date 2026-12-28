@@ -1,0 +1,20 @@
+# Kaggle credentials — NEVER commit these
+kaggle.json
+.kaggle/
+.env
+*.pem
+*.key
+# Scene + render outputs (large, video-specific — never in the repo)
+*.blend
+*.blend1
+*.zip
+*.mp4
+*.png
+*.jpg
+*.jpeg
+output/
+frames/
+# Python / OS noise
+__pycache__/
+*.pyc
+.DS_Store

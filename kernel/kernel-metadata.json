@@ -1,0 +1,13 @@
+{
+  "code_file": "render.py",
+  "competition_sources": [],
+  "dataset_sources": [],
+  "enable_gpu": true,
+  "enable_internet": true,
+  "id": "YOUR_KAGGLE_USERNAME/zeck-video-render-seg1",
+  "is_private": true,
+  "kernel_sources": [],
+  "kernel_type": "script",
+  "language": "python",
+  "title": "Zeck Video Render \u2014 seg1"
+}
